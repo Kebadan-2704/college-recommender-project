@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/welcome/OneDrive/Desktop/college-recommender/mlruns/781138093316251600/7865ae5b3a4c44b3986cbae865f485e9/artifacts
+end_time: 1761748158586
+entry_point_name: ''
+experiment_id: '781138093316251600'
+lifecycle_stage: active
+run_id: 7865ae5b3a4c44b3986cbae865f485e9
+run_name: train_arts_model
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761748147292
+status: 3
+tags: []
+user_id: welcome

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/welcome/OneDrive/Desktop/college-recommender/mlruns/781138093316251600/models/m-3b06d62403294d6baa63e2e8dd4d259a/artifacts
+creation_timestamp: 1761748138375
+experiment_id: '781138093316251600'
+last_updated_timestamp: 1761748147173
+model_id: m-3b06d62403294d6baa63e2e8dd4d259a
+model_type: null
+name: medical_model
+source_run_id: 5df3c8429a5948c5a29ef61a939f193d
+status: 2
+status_message: null

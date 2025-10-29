@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/welcome/OneDrive/Desktop/college-recommender/mlruns/730503189938934524/models/m-4423ac5c6b834e48a2018a4f3cfbbc69/artifacts
+creation_timestamp: 1761746458932
+experiment_id: '730503189938934524'
+last_updated_timestamp: 1761746481013
+model_id: m-4423ac5c6b834e48a2018a4f3cfbbc69
+model_type: null
+name: engineering_college_model
+source_run_id: 01299e84fa2244e2bfb0ff7bf426b047
+status: 2
+status_message: null

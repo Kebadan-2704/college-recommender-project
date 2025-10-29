@@ -1,0 +1,32 @@
+artifact_path: file:///C:/Users/welcome/OneDrive/Desktop/college-recommender/mlruns/781138093316251600/models/m-784a24cc2e714c47b8815fdc2eee5d3e/artifacts
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: xgb
+    xgb_version: 3.1.1
+is_signature_from_type_hint: false
+mlflow_version: 3.5.1
+model_id: m-784a24cc2e714c47b8815fdc2eee5d3e
+model_size_bytes: 360868
+model_uuid: m-784a24cc2e714c47b8815fdc2eee5d3e
+prompts: null
+run_id: 7865ae5b3a4c44b3986cbae865f485e9
+saved_input_example_info:
+  artifact_path: input_example.json
+  serving_input_path: serving_input_example.json
+  type: ndarray
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1, 2]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-10-29 14:29:10.425930'

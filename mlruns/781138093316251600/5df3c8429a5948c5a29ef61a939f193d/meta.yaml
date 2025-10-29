@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/welcome/OneDrive/Desktop/college-recommender/mlruns/781138093316251600/5df3c8429a5948c5a29ef61a939f193d/artifacts
+end_time: 1761748147232
+entry_point_name: ''
+experiment_id: '781138093316251600'
+lifecycle_stage: active
+run_id: 5df3c8429a5948c5a29ef61a939f193d
+run_name: train_medical_model
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761748135162
+status: 3
+tags: []
+user_id: welcome

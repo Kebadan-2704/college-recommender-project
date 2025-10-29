@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+mlflow
+numpy
+pydantic
+gunicorn
+pytest
+requests
+xgboost
+httpx
+pytest-asyncio
